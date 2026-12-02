@@ -14,8 +14,8 @@
     "ADA": "HOLD",
     "XLM": "HOLD",
     "XRP": "HOLD",
-    "ALGO": "HOLD",
-    "HBAR": "HOLD",
+    "ALGO": "SELL",
+    "HBAR": "SELL",
     "LINK": "HOLD"
   },
   "last_report_date": "2026-12-02"
