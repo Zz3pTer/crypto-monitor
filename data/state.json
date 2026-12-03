@@ -13,8 +13,8 @@
     "SOL": "HOLD",
     "ADA": "SELL",
     "XLM": "SELL",
-    "XRP": "SELL",
-    "ALGO": "BUY",
+    "XRP": "HOLD",
+    "ALGO": "HOLD",
     "HBAR": "SELL",
     "LINK": "HOLD"
   },
