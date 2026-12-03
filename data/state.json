@@ -10,11 +10,11 @@
   "live_signals": {
     "BTC": "HOLD",
     "ETH": "HOLD",
-    "SOL": "HOLD",
+    "SOL": "SELL",
     "ADA": "HOLD",
     "XLM": "SELL",
     "XRP": "HOLD",
-    "ALGO": "BUY",
+    "ALGO": "HOLD",
     "HBAR": "SELL",
     "LINK": "HOLD"
   },
