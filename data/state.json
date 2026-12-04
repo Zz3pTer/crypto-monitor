@@ -9,13 +9,13 @@
   },
   "live_signals": {
     "BTC": "SELL",
-    "ETH": "HOLD",
+    "ETH": "SELL",
     "SOL": "SELL",
     "ADA": "HOLD",
     "XLM": "SELL",
     "XRP": "SELL",
-    "ALGO": "BUY",
-    "HBAR": "HOLD",
+    "ALGO": "HOLD",
+    "HBAR": "SELL",
     "LINK": "HOLD"
   },
   "last_report_date": "2026-12-04"
