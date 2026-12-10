@@ -206,5 +206,6 @@
 {"date": "2026-12-06", "close": 43078.71, "score": -50, "signal": "SELL"},
 {"date": "2026-12-07", "close": 46428.74, "score": -30, "signal": "SELL"},
 {"date": "2026-12-08", "close": 47428.06, "score": -30, "signal": "SELL"},
-{"date": "2026-12-09", "close": 47328.08, "score": -30, "signal": "SELL"}
+{"date": "2026-12-09", "close": 47328.08, "score": -30, "signal": "SELL"},
+{"date": "2026-12-10", "close": 50433.05, "score": -45, "signal": "SELL"}
 ]
