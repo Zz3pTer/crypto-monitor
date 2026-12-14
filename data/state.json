@@ -12,9 +12,9 @@
     "ETH": "HOLD",
     "SOL": "HOLD",
     "ADA": "HOLD",
-    "XLM": "SELL",
+    "XLM": "HOLD",
     "XRP": "HOLD",
-    "ALGO": "SELL",
+    "ALGO": "HOLD",
     "HBAR": "HOLD",
     "LINK": "SELL"
   },
