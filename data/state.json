@@ -9,7 +9,7 @@
   },
   "live_signals": {
     "BTC": "HOLD",
-    "ETH": "SELL",
+    "ETH": "HOLD",
     "SOL": "SELL",
     "ADA": "SELL",
     "XLM": "SELL",
