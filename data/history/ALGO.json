@@ -218,5 +218,6 @@
 {"date": "2026-12-18", "close": 0.1023, "score": 15, "signal": "HOLD"},
 {"date": "2026-12-19", "close": 0.1048, "score": 25, "signal": "HOLD"},
 {"date": "2026-12-20", "close": 0.1046, "score": 15, "signal": "HOLD"},
-{"date": "2026-12-21", "close": 0.1061, "score": 15, "signal": "HOLD"}
+{"date": "2026-12-21", "close": 0.1061, "score": 15, "signal": "HOLD"},
+{"date": "2026-12-22", "close": 0.0965, "score": -25, "signal": "HOLD"}
 ]
