@@ -15,8 +15,8 @@
     "XLM": "HOLD",
     "XRP": "HOLD",
     "ALGO": "BUY",
-    "HBAR": "HOLD",
+    "HBAR": "SELL",
     "LINK": "HOLD"
   },
-  "last_report_date": "2026-12-22"
+  "last_report_date": "2026-12-23"
 }
