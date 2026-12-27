@@ -8,13 +8,13 @@
     }
   },
   "live_signals": {
-    "BTC": "SELL",
+    "BTC": "HOLD",
     "ETH": "HOLD",
     "SOL": "SELL",
     "ADA": "SELL",
     "XLM": "SELL",
     "XRP": "SELL",
-    "ALGO": "HOLD",
+    "ALGO": "BUY",
     "HBAR": "SELL",
     "LINK": "HOLD"
   },
