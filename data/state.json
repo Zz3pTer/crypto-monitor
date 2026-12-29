@@ -11,12 +11,12 @@
     "BTC": "HOLD",
     "ETH": "HOLD",
     "SOL": "HOLD",
-    "ADA": "SELL",
+    "ADA": "HOLD",
     "XLM": "SELL",
     "XRP": "SELL",
     "ALGO": "HOLD",
     "HBAR": "SELL",
     "LINK": "HOLD"
   },
-  "last_report_date": "2026-12-28"
+  "last_report_date": "2026-12-29"
 }
